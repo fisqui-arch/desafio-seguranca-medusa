@@ -70,7 +70,7 @@ IMG: Print08 <img width="351" height="252" alt="Print08" src="https://github.com
 
 ###Ataque Brute Force com Medusa bem sucedido!! ###
 
-###Ataque com Simulação de tentativas em formulário web(DVWA) ###
+**###Ataque com Simulação de tentativas em formulário web(DVWA) ###**
 
 Agora, vamos tentar automatizar um sistema de tentativas de login e senha em um formulário de login, explorando quaisquer vulnerabilidades encontradas.
 
@@ -92,7 +92,7 @@ IMG: Print002 <img width="1917" height="877" alt="Print002" src="https://github.
 
 Também nota-se que a resposta para o login incorreto é : 'Login Failed', que será utilizado como parametro de erro para o Medusa posteriormente.
 
-# Automação#
+# Automação
 
 Primeiramente, criaremos duas listas: uma com nomes de usuários possíveis e outra com senhas possíveis, chamadas de wordlists.Utilizando os comandos:
 
